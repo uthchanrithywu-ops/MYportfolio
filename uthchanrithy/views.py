@@ -1,0 +1,89 @@
+from django.shortcuts import render
+
+def cv(request):
+
+    context = {
+        "personal": {
+            "name": "Uth Chanrithy",
+            "email": "uchanrithy@gmail.com",
+            "phone": "010405003",
+            "birthday": "10 Jan 2005",
+            "gender": "Male",
+            "location": "Thmor Kol Village, Choam Chao Commune, Phnom Penh, Cambodia",
+            "photo": "uthchanrithy/images/Rithy.jpg"
+        },
+
+        "education": [
+            {
+                "school": "Western University",
+                "major": "Computer Science",
+                "year": "Year 3 Semester 1",
+                "gpa": "3.50"
+            },
+            {
+                "school": "Milky Way School",
+                "description": "2022–2024: Graduated Grade 12 Khmer Literature. "
+                "2024: Graduated Grade 12 English Department."
+            }
+        ],
+
+        "technical_skills": [
+            "HTML",
+            "CSS",
+            "Python",
+            "Django",
+            "PHP",
+            "Boostrap",
+            "JavaScript",
+            "ReactJS",
+            "TailwindCSS",
+
+        ],
+
+        "soft_skills": [
+            "Communication",
+            "Teamwork",
+            "Problem Solving",
+            "Leadership",
+            "Research"
+        ],
+
+        "experience": [
+            {
+                "type": "Internship",
+                "company": "Spring Education Center",
+                "role": "Marketing Intern",
+                "year": "2025"
+            },
+            {
+                "type": "Project",
+                "About": "Personal CV Website",
+                "role": "Built using HTML, CSS, and Django",
+                "year": "2/1/2026"
+            },
+            {
+                "type": "Project",
+                "About": "Library Management System",
+                "role": "Built using PHP and SQLServer",
+                "year": "10/20/2026",
+                "link": "https://rithy.infinityfree.me/?i=1"
+            },
+            {
+                "type": "Project",
+                "About": "School Frontend Website",
+                "role": "Built using ReactJS and TailwindCSS",
+                "year": "10/20/2026",
+                "link": "https://uthchanrithywu-ops.github.io/Assignment/"
+            },
+        ],
+
+        "hobbies": [
+            "Coding",
+            "Gaming",
+            "Reading",
+            "Football",
+            "Music"
+        ]
+    }
+
+    return render(request, "uthchanrithy/rithy.html", context)
