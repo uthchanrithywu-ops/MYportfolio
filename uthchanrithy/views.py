@@ -66,14 +66,21 @@ def cv(request):
                 "About": "Library Management System",
                 "role": "Built using PHP and SQLServer",
                 "year": "10/20/2026",
-                "link": "https://rithy.infinityfree.me/?i=1"
+                "link": "https://rithy.infinityfree.me/"
             },
             {
                 "type": "Project",
                 "About": "School Frontend Website",
                 "role": "Built using ReactJS and TailwindCSS",
                 "year": "10/20/2026",
-                "link": "https://uthchanrithywu-ops.github.io/Assignment/"
+                "link": "https://school-frontend-website-react.vercel.app/"
+            },
+            {
+                "type": "Project",
+                "About": "BACILL Calculator Website",
+                "role": "Built using PHP and SQLServer",
+                "year": "10/20/2026",
+                "link": "http://bacillcalculate.infinityfree.me/Login_signup/login.php"
             },
         ],
 
