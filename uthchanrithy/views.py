@@ -73,7 +73,7 @@ def cv(request):
                 "About": "School Frontend Website",
                 "role": "Built using ReactJS and TailwindCSS",
                 "year": "10/20/2026",
-                "link": "https://school-frontend-website-react.vercel.app/"
+                "link": "https://scholl-fronted-website-react.vercel.app/"
             },
             {
                 "type": "Project",
