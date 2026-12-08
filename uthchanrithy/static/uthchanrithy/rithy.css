@@ -117,14 +117,15 @@ a { color: inherit; }
 }
 
 @media (max-width: 450px) {
-    .nav-links { gap: 9px; }
+    .nav-links { gap: 10px; }
     .nav-links a { font-size: 9px; }
-    .hero-inner { grid-template-columns: 1fr; padding-top: 32px; }
-    .hero-copy { padding-bottom: 0; }
-    .hero-portrait-wrap { position: relative; top: auto; right: auto; width: 100%; min-height: 132px; justify-content: flex-end; margin-top: 10px; opacity: 1; }
-    .profile-photo { width: 112px; }
-    .portrait-orbit { width: 125px; }
-    .hero-description { max-width: 100%; }
+    .hero-inner { grid-template-columns: minmax(0, 1fr) 88px; align-items: start; gap: 12px; padding: 34px 0 22px; }
+    .hero-copy { padding: 8px 0 0; }
+    .hero h1 { font-size: clamp(28px, 8vw, 32px); }
+    .hero-portrait-wrap { position: relative; top: auto; right: auto; width: 88px; height: 88px; min-height: 88px; margin-top: 52px; opacity: 1; }
+    .profile-photo { width: 80px; }
+    .portrait-orbit { width: 88px; }
+    .hero-description { max-width: 100%; font-size: 11px; }
     .hero-meta { align-items: flex-start; flex-direction: column; gap: 3px; }
     .skills-grid, .contact-grid { grid-template-columns: 1fr; }
     .site-footer { flex-wrap: wrap; }
