@@ -15,15 +15,15 @@ def cv(request):
 
         "education": [
             {
+                "school": "Milky Way School",
+                "description": "2022–2024: Graduated Grade 12 Khmer Literature. "
+                "2024: Graduated Grade 12 English Department."
+            },
+            {
                 "school": "Western University",
                 "major": "Computer Science",
                 "year": "Year 3 Semester 1",
                 "gpa": "3.50"
-            },
-            {
-                "school": "Milky Way School",
-                "description": "2022–2024: Graduated Grade 12 Khmer Literature. "
-                "2024: Graduated Grade 12 English Department."
             }
         ],
 
@@ -83,6 +83,12 @@ def cv(request):
                 "link": "http://bacillcalculate.infinityfree.me/Login_signup/login.php"
             },
         ],
+        "contact_info": {
+            "email": "uchanrithy@gmail.com",
+            "phone": "+855 10405003",
+            "Telegram": "@UC_RITHY",
+            "github": "https://github.com/uthchanrithywu-ops",
+        },
 
         "hobbies": [
             "Coding",
