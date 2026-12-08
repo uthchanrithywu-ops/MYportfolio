@@ -121,10 +121,10 @@ a { color: inherit; }
     .nav-links a { font-size: 9px; }
     .hero-inner { grid-template-columns: 1fr; padding-top: 32px; }
     .hero-copy { padding-bottom: 0; }
-    .hero-portrait-wrap { position: absolute; top: 52px; right: -7px; width: 125px; min-height: 125px; opacity: .3; }
+    .hero-portrait-wrap { position: relative; top: auto; right: auto; width: 100%; min-height: 132px; justify-content: flex-end; margin-top: 10px; opacity: 1; }
     .profile-photo { width: 112px; }
     .portrait-orbit { width: 125px; }
-    .hero-description { max-width: 270px; }
+    .hero-description { max-width: 100%; }
     .hero-meta { align-items: flex-start; flex-direction: column; gap: 3px; }
     .skills-grid, .contact-grid { grid-template-columns: 1fr; }
     .site-footer { flex-wrap: wrap; }
