@@ -34,6 +34,7 @@
                 <div class="hero-portrait-wrap">
                     <img class="profile-photo" src="{% static 'uthchanrithy/images/Rithy.jpg' %}"
                         alt="Portrait of {{ personal.name }}">
+                    <span class="photo-copyright" aria-label="Copyright">&copy;</span>
                     <span class="portrait-orbit" aria-hidden="true"></span>
                 </div>
             </div>
@@ -47,7 +48,7 @@
             <section class="light-section about-section" id="about">
                 <div class="section-heading">
                     <p class="eyebrow">A LITTLE ABOUT ME</p>
-                    <h2>Learning today.<br><span>Building for tomorrow.</span></h2>
+                    <h2>Learning today. <span>Building for tomorrow.</span></h2>
                     <p class="section-intro">My background and education are the starting point for everything I create.
                     </p>
                 </div>
@@ -59,7 +60,11 @@
                         {% if edu.major %}<p>{{ edu.major }}</p>{% endif %}
                         {% if edu.year %}<p class="muted">{{ edu.year }}{% if edu.gpa %} · GPA {{ edu.gpa }}{% endif %}
                         </p>{% endif %}
-                        {% if edu.description %}<p class="muted">{{ edu.description }}</p>{% endif %}
+                        {% if edu.description_lines %}
+                            <div class="education-description">
+                                {% for line in edu.description_lines %}<p class="muted">{{ line }}</p>{% endfor %}
+                            </div>
+                        {% endif %}
                     </article>
                     {% endfor %}
                 </div>

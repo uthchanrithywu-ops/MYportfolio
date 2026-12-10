@@ -16,14 +16,16 @@ def cv(request):
         "education": [
             {
                 "school": "Milky Way School",
-                "description": "2022–2024: Graduated Grade 12 Khmer Literature. "
-                "2024: Graduated Grade 12 English Department."
+                "description_lines": [
+                    "2013–2024: Graduated Grade 12 Khmer Literature.",
+                    "2013-2034: Graduated Grade 12 English Department."
+                ]
             },
             {
                 "school": "Western University",
                 "major": "Computer Science",
                 "year": "Year 3 Semester 1",
-                "gpa": "3.50"
+                "gpa": "3.39"
             }
         ],
 
@@ -65,21 +67,21 @@ def cv(request):
                 "type": "Project",
                 "About": "Library Management System",
                 "role": "Built using PHP and SQLServer",
-                "year": "10/20/2026",
+                "year": "20/10/2026",
                 "link": "https://rithy.infinityfree.me/"
             },
             {
                 "type": "Project",
                 "About": "School Frontend Website",
                 "role": "Built using ReactJS and TailwindCSS",
-                "year": "10/20/2026",
+                "year": "20/5/2026",
                 "link": "https://scholl-fronted-website-react.vercel.app/"
             },
             {
                 "type": "Project",
                 "About": "BACILL Calculator Website",
                 "role": "Built using PHP and SQLServer",
-                "year": "10/20/2026",
+                "year": "14/6/2026",
                 "link": "http://bacillcalculate.infinityfree.me/Login_signup/login.php"
             },
         ],
